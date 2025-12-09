@@ -1,0 +1,31 @@
+.venv
+# Python
+*.pyc
+__pycache__/
+.venv/
+venv/
+env/
+dist/
+build/
+*.log
+.env # For Python-specific environment variables
+
+snapshots_after_bd91bed/
+snapshots_before_bd91bed/
+# React
+clientApp/node_modules/
+clientApp/build/ # If React build output is in the root 'build' directory
+clientApp/dist/ # If React build output is in the root 'dist' directory
+clientApp/npm-debug.log*
+clientApp/yarn-debug.log*
+clientApp/yarn-error.log*
+.env # For React-specific environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Common
+.idea/
+.vscode/
+.DS_Store
