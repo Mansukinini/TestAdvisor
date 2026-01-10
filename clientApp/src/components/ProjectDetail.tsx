@@ -33,7 +33,7 @@ export default function ProjectDetail() {
                     </div>
                 </div>
                 <div className="row mb-3">
-                    <label htmlFor="project" className="col-sm-2 col-form-label">Project</label>
+                    <label htmlFor="project" className="col-sm-2 col-form-label">Project test</label>
                     <div className="col-sm-6">
                         <input type="text" className="form-control" name="project" value={project} onChange={onChange}/>
                     </div>
